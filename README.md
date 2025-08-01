@@ -52,6 +52,12 @@ CatFactsApp/
    dotnet ef database update
    ```
 
+   Si presenta algun fallo al ejecutar la migracion ejecutar:
+
+    ```bash
+    dotnet tool install --global dotnet-ef
+     ```
+
 3. Ejecutar la aplicación:
 
    ```bash
